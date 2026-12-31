@@ -1,19 +1,34 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark light">
+    <meta
+      name="description"
+      content="Почему так трудно удержать внимание и как вернуться к работе, когда всё вокруг отвлекает. Пять советов и небольшая пауза в картинках."
+    >
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any">
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png">
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/dark.css">
+    <link rel="stylesheet" href="./styles/light.css">
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
+      <span class="header__rec" aria-hidden="true">REC</span>
+      <nav class="header__theme-menu" aria-label="Цветовая тема">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_type_light"
+              type="button"
             >
               День
             </button>
@@ -21,6 +36,7 @@
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
+              type="button"
               disabled
             >
               Авто
@@ -29,12 +45,199 @@
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_type_dark"
+              type="button"
             >
               Неон
             </button>
           </li>
         </ul>
       </nav>
+      <h1 class="header__title display-title" lang="en">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br>
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+    <main class="content">
+      <section class="section section_layout_split">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>
+              Особенно сложно сосредоточиться, когда задач много и все они
+              важные. Где же легендарная многозадачность, когда она так нужна
+              вам и всем нанимающим менеджерам этого мира? Исследователи
+              <a class="article__link" href="https://pubmed.ncbi.nlm.nih.gov/17178412/" target="_blank" rel="noopener noreferrer">выяснили</a>,
+              что даже при выборе между двумя простыми действиями второе решение
+              часто ждёт первого. Представьте, что вы исправляете ошибку в коде
+              и параллельно отвечаете коллеге. Отправили сообщение, вернулись
+              в редактор и снова ищете ту самую строчку, хотя только что смотрели
+              прямо на неё.
+            </p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Дофамин</h3>
+            <p>
+              Знакомая история? Пишете статью, решаете на секунду проверить,
+              сколько лайков собрала вчерашняя фотография, а через полчаса
+              смотрите видео о том, как спят выдры. В ожидании приятного
+              сюрприза участвует дофамин. Новая реакция на фото может появиться
+              в любой момент, и проверить это очень легко. А до той приятной
+              минуты, когда вы поставите в статье последнюю точку, ещё
+              целых три абзаца. Неудивительно, что рука снова тянется к телефону.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section_layout_columns">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>
+              А если вы закрыли лишние вкладки, убрали телефон и всё равно
+              отвлекаетесь? Возможно, в голове остался целый список дел.
+              Купить билеты, позвонить другу, забрать заказ до восьми.
+              Попробуйте выписать эти дела на листок. Рядом с каждым укажите,
+              когда к нему вернётесь. Теперь можно спокойно заняться первой
+              задачей.
+            </p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Еда</h3>
+            <p>
+              С утра был кофе, на обед планировался суп, но тут начался
+              созвон. За ним ещё один. Теперь на часах четыре, а в голове
+              одна мысль о том, что за углом открылась булочная. Можно ещё
+              полчаса спорить с собой о силе воли. А можно наконец закрыть
+              ноутбук и пообедать. Кстати, как там ваш суп?
+            </p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Гаджеты</h3>
+            <p>
+              На экране ноутбука открыт редактор кода, в наушниках идёт
+              подкаст, на телефоне мигает огонёк. Можно даже не читать
+              сообщение. Пока вы гадаете, кто написал, ведущий уже объяснил
+              самое интересное. Отматываете запись назад и замечаете, что
+              курсор в редакторе всё ещё стоит на первой строчке.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section_layout_split">
+        <h2 class="section__title">
+          Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)
+        </h2>
+        <div class="section__articles">
+          <h3 class="title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="article">
+            <h4 class="article__subtitle title-decor">Представьте небо и облака</h4>
+            <p>
+              Или листья в ручье. Выберите картинку, на которую вам приятно
+              смотреть, и на минуту закройте глаза. Вот чистое синее небо.
+              Слева появляется облако. Это мысль о том, что скоро сдавать
+              большой проект. Следом плывёт ещё одно, про завтрашнюю встречу.
+              Понаблюдайте, как они проплывают мимо. Если вы вдруг поймали
+              себя на том, что уже составляете план встречи, вернитесь к небу.
+              А когда откроете глаза, выберите одно маленькое дело, с которого
+              хотите начать прямо сейчас.
+            </p>
+          </article>
+          <article class="article">
+            <h4 class="article__subtitle title-decor">Включите музыку</h4>
+            <p>
+              Под любимую песню так и хочется подпевать. Для работы с текстом
+              попробуйте спокойную мелодию без слов, шум дождя или звуки
+              знакомой кофейни. Подберите громкость, при которой вы ещё
+              слышите фон, но уже не пытаетесь угадать, какой трек заиграет
+              следующим.
+            </p>
+          </article>
+          <article class="article">
+            <h4 class="article__subtitle title-decor">Прогуляйтесь</h4>
+            <p>
+              Если рядом есть парк, загляните туда. Один
+              <a class="article__link" href="https://pubmed.ncbi.nlm.nih.gov/19121124/" target="_blank" rel="noopener noreferrer">эксперимент</a>
+              показал, что после прогулки на природе участники лучше справлялись
+              с заданиями на внимание. Даже если до ближайшего леса час езды,
+              можно выйти во двор и посмотреть, что изменилось на знакомой
+              дорожке с прошлой недели.
+            </p>
+          </article>
+          <article class="article">
+            <h4 class="article__subtitle title-decor">Хорошо ешьте</h4>
+            <p>
+              Запланируйте обед так же, как планируете встречи. Поставьте
+              в календарь полчаса, приготовьте что-нибудь вкусное и отойдите
+              от экрана. Заодно заметите, какие продукты на вашей кухне
+              заканчиваются быстрее всего. Теперь вы знаете, что купить
+              к следующей рабочей неделе.
+            </p>
+          </article>
+          <article class="article">
+            <h4 class="article__subtitle title-decor">Читайте</h4>
+            <p>
+              Настоящие бумажные книги. Начните с короткого рассказа или
+              одной главы. Оставьте телефон в соседней комнате и попробуйте
+              дочитать до закладки. Самое трудное теперь — вовремя отложить
+              книгу, если как раз началось самое интересное.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h2 class="title-decor">А можно в картинках?</h2>
+        <div class="gallery__grid">
+          <img
+            class="gallery__image gallery__image_type_sunset"
+            src="./images/sunset.png"
+            width="1500"
+            height="600"
+            alt="Солнце садится за горы и отражается в розовой воде"
+            loading="lazy"
+          >
+          <img
+            class="gallery__image gallery__image_type_ice"
+            src="./images/ice-cream.png"
+            width="600"
+            height="600"
+            alt="Креманка с мороженым в виде котят, ягодами и вафельными трубочками"
+            loading="lazy"
+          >
+          <img
+            class="gallery__image gallery__image_type_tape"
+            src="./images/tape.png"
+            width="900"
+            height="600"
+            alt="Сиреневая аудиокассета перед окном музыкального проигрывателя"
+            loading="lazy"
+          >
+          <img
+            class="gallery__image gallery__image_type_books"
+            src="./images/books.png"
+            width="600"
+            height="600"
+            alt="Розовая чашка на высокой стопке разноцветных книг"
+            loading="lazy"
+          >
+          <img
+            class="gallery__image gallery__image_type_street"
+            src="./images/street.png"
+            width="900"
+            height="600"
+            alt="Пустая улица с маленькими домами, вывесками и розовыми деревьями"
+            loading="lazy"
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title display-title" lang="en">focus</h2>
+    </footer>
   </body>
 </html>
