@@ -1,6 +1,6 @@
 # Сложно сосредоточиться
 
-[Репозиторий проекта](https://github.com/meeucg/slozhno-sosredotochitsya-ad) · [Макет в Figma](https://clck.ru/3MwWDw)
+[Репозиторий проекта](https://github.com/meeucg/slozhno-sosredotochitsya-ad) · [Макет в Figma](https://clck.ru/3MwWDw) · [Автотесты](https://github.com/meeucg/slozhno-sosredotochitsya-ad/actions)
 
 Адаптивная статья о внимании с пятью советами и галереей. Стили написаны по принципу Mobile First. На ширине от 768 и 1024 пикселей меняются сетка, отступы и расположение элементов.
 
