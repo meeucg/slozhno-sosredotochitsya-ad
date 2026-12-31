@@ -9,6 +9,7 @@
   --heading-shadow: var(--accent-color);
   --control-color: var(--text-color);
   --control-hover: rgb(50 49 45 / 0.4);
+  --menu-column-gap: 10px;
   --rec-display: none;
 }
 
@@ -24,6 +25,7 @@
     --heading-shadow: var(--accent-color);
     --control-color: var(--text-color);
     --control-hover: rgb(50 49 45 / 0.4);
+    --menu-column-gap: 10px;
     --rec-display: none;
   }
 }

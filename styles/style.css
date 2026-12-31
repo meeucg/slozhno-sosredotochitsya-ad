@@ -76,7 +76,7 @@
 .header__theme-menu-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 10px var(--menu-column-gap);
 }
 
 .header__theme-menu-button {
@@ -111,7 +111,6 @@
 .display-title {
   color: var(--heading-color);
   font-weight: 700;
-  font-size: var(--title-size);
   font-size: min(var(--title-size), 33.3cqi);
   line-height: 0.825;
 }

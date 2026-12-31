@@ -1,4 +1,10 @@
-/* При ручном выборе неона системное предпочтение больше не действует. */
+/* В режиме «Авто» тёмная палитра берётся из variables.css. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+
 :root.theme-dark {
   color-scheme: dark;
   --page-bg: #000028;
@@ -10,5 +16,6 @@
   --heading-shadow: var(--accent-color);
   --control-color: var(--accent-color);
   --control-hover: rgb(255 0 112 / 0.4);
+  --menu-column-gap: 22px;
   --rec-display: flex;
 }

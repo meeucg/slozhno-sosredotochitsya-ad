@@ -15,6 +15,7 @@
   --heading-shadow: var(--accent-color);
   --control-color: var(--accent-color);
   --control-hover: rgb(255 0 112 / 0.4);
+  --menu-column-gap: 22px;
   --rec-display: flex;
 }
 
